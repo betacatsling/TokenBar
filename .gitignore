@@ -1,0 +1,42 @@
+# SwiftPM build artifacts
+.build/
+dist/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Stray --render output files (contain real local usage data)
+--out
+--tab
+*.png
+
+# Local preferences, account material and collected usage
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.p8
+auth.json
+settings.json
+CodexAccounts/*.json
+CodexAccounts/login-*/
+billing.json
+pricing-overrides.json
+*-cache*.json
+remote-*.json
+widget-usage.json
+last-snapshot.json
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+*.jsonl
+*.log
+*.har
+*.patch
+*.bundle
